@@ -7,13 +7,16 @@ import Models from "./Pages/Models";
 import TestimonialsPage from "./Pages/TestimonialsPage";
 import Team from "./Pages/Team";
 import Contact from "./Pages/Contact";
-
+import SignIn from "./Pages/SignIn";
+import SignUp from "./Pages/SignUp";
 function App() {
   return (
     <>
       <Navbar />
       <Routes>
         <Route index path="/" element={<Home />} />
+        <Route path="/signin" element={<SignIn />} />
+        <Route path="/register" element={<SignUp />} />
         <Route path="about" element={<About />} />
         <Route path="models" element={<Models />} />
         <Route path="testimonials" element={<TestimonialsPage />} />

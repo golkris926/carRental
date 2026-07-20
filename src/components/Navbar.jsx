@@ -100,8 +100,8 @@ function Navbar() {
             <Link className="navbar__buttons__sign-in" to="/">
               Sign In
             </Link>
-            <Link className="navbar__buttons__register" to="/">
-              Register
+            <Link className="navbar__buttons__sign-up" to="/">
+              Sign Up
             </Link>
           </div>
 
